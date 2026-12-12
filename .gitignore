@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+venv/
+venv311/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.log
+
+downloads/
+uploads/
+vector_db/
